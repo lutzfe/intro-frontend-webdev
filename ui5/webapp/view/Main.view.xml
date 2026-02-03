@@ -1,0 +1,27 @@
+<mvc:View
+	controllerName="intro.webdev.frontend.controller.Main"
+	displayBlock="true"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns:form="sap.ui.layout.form">
+
+	<Page
+		title="{i18n>appTitle}"
+		id="page">
+		<content>
+			<VBox justifyContent="Center" alignItems="Center" height="100%">
+				<form:SimpleForm editable="true">
+					<form:content>
+						<Label text="Email"/>
+						<Input type="Email" value="{/email}"/>
+						<Label text="Password"/>
+						<Input type="Password" value="{/password}"/>
+					</form:content>
+				</form:SimpleForm>
+				<Text text="Hello {/email}!"/>
+				<Text text="Password length: {= ${/password}.length}"/>
+			</VBox>
+		</content>
+	</Page>
+
+</mvc:View>

@@ -1,0 +1,12 @@
+<form class="flex flex-col gap-3 items-center h-dvh justify-center">
+    <label class="input">
+      <span class="label">Email:</span>
+      <input type="email" [formField]="loginForm.email"/>
+    </label>
+    <label class="input">
+      <span class="label">Password:</span>
+      <input type="password" [formField]="loginForm.password"/>
+    </label>
+  <p>Hello {{ loginForm.email().value() }}!</p>
+  <p>Password length: {{ loginForm.password().value().length }}</p>
+</form>
